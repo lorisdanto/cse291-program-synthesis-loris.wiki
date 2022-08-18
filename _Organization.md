@@ -3,12 +3,12 @@ This course consists of lectures, reading and reviewing research papers, and a f
 # Grading
 
 * Paper reviews: 45%
-* * 9 papers, 5% each
+  * 9 papers, 5% each
 * Final Project: 50%
-* * Team formed by deadline: 5%
-* * 1-page project proposal: 15%
-* * Project presentation: 15%
-* * Final report: 15%
+  * Team formed by deadline: 5%
+  * 1-page project proposal: 15%
+  * Project presentation: 15%
+  * Final report: 15%
 * Class Participation: 5%
 
 # Paper Reviews
