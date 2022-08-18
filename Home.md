@@ -1,8 +1,8 @@
 CSE 703: Program Synthesis
 
-Instructor: [Nadia Polikarpova](https://cseweb.ucsd.edu/~npolikarpova/)
+Instructor: [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/)
 Time: Mondays, Wednesdays, Fridays 2:30-3:45 PM
-Location: ENGR HALL
+Location: ENGR HALL 2317
 Office Hours: after class on Mondays
 Discussions: join [Slack](https://join.slack.com/t/cs703programs-mpl7479/shared_invite/zt-1ehz8r5zp-PFwK89ViQvhb79Fk19gw_w)
 
