@@ -19,12 +19,12 @@
 |Wed<br/> 10/5  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | | | |
 |Fri<br/> 10/7  | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | |
 |Mon<br/> 10/10  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | |
-|Wed<br/> 10/12  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
+|Wed<br/> 10/12  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 |Fri<br/> 10/14  | Loris Travels| |
 |Mon<br/> 10/17  | Loris Travels| |
 |Wed<br/> 10/19  | Loris Travels| |
 |Fri<br/> 10/21  | Loris Travels| |
-|Mon<br/> 10/24  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
+|Mon<br/> 10/24  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | |
 | |**Module III: Advanced Topics** | |
 |Wed<br/> 10/26   | User interaction in synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  |
 |Fri<br/> 10/28   | User interaction in synthesis (cont.) | |
