@@ -5,7 +5,20 @@ Here are some project ideas, roughly in the order of increasing difficulty / sco
 * **CEGIS**: Re-implement a symbolic program synthesizer based on a CEGIS loop. Your synthesizer must accept input in the [Sygus](http://sygus.org/) format.
 
 * **SemGuS**: Build a [SemGuS](https://www.semgus.org/) solver. You can try to adapt any of the techniques we learned in class for SyGuS and expressions to this new domain. You can build on top of the existing solvers in the SemGuS github repository or build your own solver on top of the given parser. It is ok to target a somewhat specific domain and contribute SemGuS benchmarks in that domain in the SemGuS repository. 
-Possible synthesis algorithms to implement are Frangel, MCMC, Symbolic solvers, Neural solvers, Advanced Enumeration techniques.
+Possible synthesis algorithms to implement are 
+** Frangel 
+** MCMC
+** Symbolic solvers (e.g., Brahma, Linear, Tree encodings) 
+** Neural solvers
+** Advanced Enumeration techniques.
+
+* **Invariant learning** Figure out how to encode invariant synthesis problems in SemGuS and build a solver for them. Techniques can involve [ICE learning](https://madhu.cs.illinois.edu/CAV14ice.pdf), [visible inductiveness](https://www.cs.utexas.edu/~amiltner/hanoi.pdf), [MaxSynthesis] (https://arxiv.org/abs/2105.00493).
+
+* **Synthesis via inductive logic programming** particularly whether any techniques from the recent synthesis literature can be used to speed up synthesis via [ILP](https://en.wikipedia.org/wiki/Inductive_logic_programming)
+
+* **Synthesis via constructive logic:** pick some appropriate synthesis algorithm, and adapt it for synthesizing a proof in a constructive logic extract code from the proof
+
+* **Example discrimination synthesis** Synthesize examples that maximally discriminate a set of programs (i.e., a set of examples on which a given set of programs disagrees most). This is useful for using such examples to guide synthesis as most programs will be proven distinguishable. Similarly, they can be used to prefer what inputs a counterexample-guided synthesis algorithm produces.
 
 * **Decompiling images to CSS/SVG**: Given an image (e.g., a logo) can we synthesize CSS that renders it? (CSS can do crazy things these days https://codepen.io/dazulu/pen/aOzqvz).
 Because CSS is more portable, maybe smaller, wouldn’t cause loading untrusted images etc. While it easy to encode the decompilation on a pixel by pixel basis, the goal would be to obtain something constructive instead (e.g., see this paper https://arxiv.org/pdf/2206.06164.pdf)
