@@ -5,12 +5,7 @@ Here are some project ideas, roughly in the order of increasing difficulty / sco
 * **CEGIS**: Re-implement a symbolic program synthesizer based on a CEGIS loop. Your synthesizer must accept input in the [Sygus](http://sygus.org/) format.
 
 * **SemGuS**: Build a [SemGuS](https://www.semgus.org/) solver. You can try to adapt any of the techniques we learned in class for SyGuS and expressions to this new domain. You can build on top of the existing solvers in the SemGuS github repository or build your own solver on top of the given parser. It is ok to target a somewhat specific domain and contribute SemGuS benchmarks in that domain in the SemGuS repository. 
-Possible synthesis algorithms to implement are 
-** Frangel 
-** MCMC
-** Symbolic solvers (e.g., Brahma, Linear, Tree encodings) 
-** Neural solvers
-** Advanced Enumeration techniques.
+Possible synthesis algorithms to implement are [Frangel](https://dl.acm.org/doi/10.1145/3290386), MCMC, Symbolic solvers (e.g., Brahma, Linear, Tree encodings), Neural solvers, Advanced Enumeration techniques.
 
 * **Invariant learning** Figure out how to encode invariant synthesis problems in SemGuS and build a solver for them. Techniques can involve [ICE learning](https://madhu.cs.illinois.edu/CAV14ice.pdf), [visible inductiveness](https://www.cs.utexas.edu/~amiltner/hanoi.pdf), [MaxSynthesis] (https://arxiv.org/abs/2105.00493).
 
