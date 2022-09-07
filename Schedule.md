@@ -2,8 +2,8 @@
 
 | Day           | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
-|Wed<br/> 9/7   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)| |
-| |**Module I: Synthesizing Simple Programs** | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
+|Wed<br/> 9/7   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
+| |**Module I: Synthesizing Simple Programs** | |
 |Fri<br/> 9/9   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\](../blob/master/lectures/Lecture02.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | | 
 |Mon<br/> 9/12  | Search space pruning: equivalence reduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
 |Wed<br/> 9/14  | Search space pruning: top-down constraint propagation. Condition abduction. EUSolver discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
