@@ -14,6 +14,7 @@ Possible synthesis algorithms to implement are [Frangel](https://dl.acm.org/doi/
 * **Synthesis via constructive logic:** pick some appropriate synthesis algorithm, and adapt it for synthesizing a proof in a constructive logic extract code from the proof
 
 * **Example discrimination synthesis** Synthesize examples that maximally discriminate a set of programs (i.e., a set of examples on which a given set of programs disagrees most). This is useful for using such examples to guide synthesis as most programs will be proven distinguishable. Similarly, they can be used to prefer what inputs a counterexample-guided synthesis algorithm produces.
+More formally: Given a set of programs (this can be a grammar up to a depth), find smallest set of examples such that all programs in the set are mutually different on at least one example--E.g., Find smallest set of strings that discriminates all regexes up to size k.
 
 * **Decompiling images to CSS/SVG**: Given an image (e.g., a logo) can we synthesize CSS that renders it? (CSS can do crazy things these days https://codepen.io/dazulu/pen/aOzqvz).
 Because CSS is more portable, maybe smaller, wouldn’t cause loading untrusted images etc. While it easy to encode the decompilation on a pixel by pixel basis, the goal would be to obtain something constructive instead (e.g., see this paper https://arxiv.org/pdf/2206.06164.pdf)
