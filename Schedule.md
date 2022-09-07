@@ -3,11 +3,11 @@
 | Day           | Class Topic / Reading Assignment | Project milestone |
 |:-------------:| ----- | :-------:|
 |Wed<br/> 9/7   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)| |
-| |**Module I: Synthesizing Simple Programs** | |
-|Fri<br/> 9/9   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf) | | 
-|Mon<br/> 9/12  | Search space pruning: equivalence reduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |
-|Wed<br/> 9/14  | Search space pruning: top-down constraint propagation. Condition abduction. EUSolver discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)
-|Fri<br/> 9/16  | Search space prioritization. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |
+| |**Module I: Synthesizing Simple Programs** | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
+|Fri<br/> 9/9   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\](../blob/master/lectures/Lecture02.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | | 
+|Mon<br/> 9/12  | Search space pruning: equivalence reduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
+|Wed<br/> 9/14  | Search space pruning: top-down constraint propagation. Condition abduction. EUSolver discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
+|Fri<br/> 9/16  | Search space prioritization. Weighted enumerative search.<br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | |[\[Book\]](https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/Program_Synthesis__The_Book__1_.pdf) | |
 |Mon<br/> 9/19  | Euphony discussion. Framework demos. Suggested project ideas. | |
 |Wed<br/> 9/21  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | |
 |Fri<br/> 9/23  | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | |
