@@ -1,4 +1,8 @@
-Here are some project ideas, roughly in the order of increasing difficulty / scope. For all projects that involve applying synthesis in a new domain, the default is to use an existing synthesis framework such as Sketch, Rosette, or PROSE, but you can also implement a synthesizer from scratch if you feel up to task. You can also take a look at the [completed projects](https://github.com/lorisdanto/cs703-program-synthesis/wiki/Completed-Projects) and implement an alternative solution for one of them. Please talk to me before deciding on your project topic.
+Here are some project ideas, roughly in the order of increasing difficulty / scope. For all projects that involve applying synthesis in a new domain, the default is to use an existing synthesis framework such as Sketch, Rosette, or PROSE, but you can also implement a synthesizer from scratch if you feel up to task. You can also take a look at the [completed projects](https://github.com/lorisdanto/cs703-program-synthesis/wiki/Completed-Projects) and implement an alternative solution for one of them. 
+
+Here is a list of [synthesis papers](https://docs.google.com/spreadsheets/d/1F0MH949En1wn-iCDS6dunkIs8YdwxZjLkXsY7Xy2iro/edit?usp=sharing) for a number of application areas (e.g., HCI, databases)
+
+Please talk to me before deciding on your project topic.
 
 * Reproduce experimental results from any paper we read.
 
