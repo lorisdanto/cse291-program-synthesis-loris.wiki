@@ -24,6 +24,13 @@ Armando Solar-Lezama: [Program sketching](https://link.springer.com/content/pdf/
 #### Synquid
 Nadia Polikarpova, Ivan Kuraj, Armando Solar-Lezama: [Program synthesis from Polymorphic Refinement Types](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi16.pdf). PLDI’16
 
+
+#### SemGuS
+Jinwoo Kim, Qinheping Hu, Loris D'Antoni, Thomas Reps, [Semantics-Guided Synthesis](https://pages.cs.wisc.edu/~loris/papers/popl21.pdf). POPL'21
+
+#### Neural Synthesis
+TBD
+
 #### TBD
 
 ## Recommended Reading (in approximate order of lectures)
