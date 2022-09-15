@@ -14,7 +14,7 @@
 |Wed<br/> 9/21  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | 
 |Fri<br/> 9/23  | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | 
 |Mon<br/> 9/26  | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | 
-|Wed<br/> 9/28   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
+|Wed<br/> 9/28   | Constraint-based search. Brahama discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
 |Fri<br/> 9/30   | Unrealizability.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
 |Mon<br/> 10/3   | Unrealizability and Nope discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
 | |**Module II: Synthesizing Complex Programs** | 
