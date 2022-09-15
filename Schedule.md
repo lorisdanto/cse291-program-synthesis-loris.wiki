@@ -1,4 +1,5 @@
 
+
 *Note: Schedule beyond next week is subject to change!*
 
 | Day           | Class Topic / Reading Assignment | 
@@ -15,24 +16,24 @@
 |Mon<br/> 9/26  | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | 
 |Wed<br/> 9/28   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
 |Fri<br/> 9/30   | Unrealizability.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
+|Mon<br/> 10/3   | Unrealizability and Nope discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
 | |**Module II: Synthesizing Complex Programs** | 
-|Mon<br/> 10/3  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| 
-|Wed<br/> 10/5  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | 
-|Fri<br/> 10/7  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
-|Mon<br/> 10/10 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
-|Wed<br/> 10/12  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | 
+|Wed<br/> 10/5  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| 
+|Fri<br/> 10/7  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | 
+|Fri<br/> 10/10  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
+|Mon<br/> 10/12 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
 |Fri<br/> 10/14  | Loris Travels - No Class| 
 |Mon<br/> 10/17  | Loris Travels - No Class| 
 |Wed<br/> 10/19  | Loris Travels - No Class| 
 |Fri<br/> 10/21  | Loris Travels - No Class| 
-|Mon<br/> 10/24  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
-|Wed<br/> 10/26  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | 
+|Mon<br/> 10/24  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | 
+|Wed<br/> 10/26  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
+|Fri<br/> 10/28  | Separation logic. Deductive synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | 
 | |**Module III: Advanced Topics** | 
-|Fri<br/> 10/28  |  Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 1). <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
-|Mon<br/> 10/31  | Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
-|Wed<br/> 11/2  | Reactive Synthesis (Part 1).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
-|Fri<br/> 11/4  | Reactive Synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
-|Mon<br/> 11/7 | TBD |
+|Mon<br/> 10/31 |  Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 1). <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
+|Wed<br/> 11/2  | Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
+|Fri<br/> 11/4  | Reactive Synthesis (Part 1).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
+|Mon<br/> 11/7  | Reactive Synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
 | 11/8--11/27 | *Work on Project* |
 |Mon<br/> 11/28 <br/>|*Project Presentations 1*.| 
 |Wed<br/> 11/30 <br/>|*Project Presentations 2*.| 
