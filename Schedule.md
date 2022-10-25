@@ -27,8 +27,8 @@
 |Wed<br/> 10/19  | Loris Travels - No Class| 
 |Fri<br/> 10/21  | Loris Travels - No Class| 
 |Mon<br/> 10/24 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
-|Wed<br/> 10/26  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture13.pdf) | 
-|Fri<br/> 10/28  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
+|Wed<br/> 10/26  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
+|Fri<br/> 10/28  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
 | |**Module III: Advanced Topics** | 
 |Mon<br/> 10/31 |  Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 1). <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
 |Wed<br/> 11/2  | Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
