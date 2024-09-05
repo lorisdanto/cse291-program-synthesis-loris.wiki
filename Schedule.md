@@ -24,10 +24,10 @@
 |Wed<br/> 11/19  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
 |Mon<br/> 11/21 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
 |Wed<br/> 11/26  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
+| |**Module III: Advanced Topics** | 
 |Fri<br/> 11/28  | NO CLASS  <br/> | 
 |Fri<br/> 12/03  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.1-semgus.pdf) | 
-| |**Module III: Advanced Topics** | 
-|Mon<br/> 12/05 |  Neural and Neuro-Symbolic synthesis (Part 1). <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
+|Mon<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
 <> |Wed<br/> 11/2  | Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
 <> |Fri<br/> 11/4  | Reactive Synthesis (Part 1).  <br/> | 
 <> |Mon<br/> 11/7  | Reactive Synthesis (Part 2).  <br/> | 
