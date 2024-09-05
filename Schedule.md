@@ -28,8 +28,5 @@
 |Fri<br/> 11/28  | NO CLASS  <br/> | 
 |Fri<br/> 12/03  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.1-semgus.pdf) | 
 |Mon<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
-<> |Wed<br/> 11/2  | Guest lecture (Yuhao Zhang) Neural and Neuro-Symbolic synthesis (Part 2).  <br/>[\[Slides\]](../blob/master/lectures/Lecture15.pdf) | 
-<> |Fri<br/> 11/4  | Reactive Synthesis (Part 1).  <br/> | 
-<> |Mon<br/> 11/7  | Reactive Synthesis (Part 2).  <br/> | 
 |Mon<br/> TBD <br/>|*Project Presentations 1*.|
 |<br/> TBD |  Project Report |
