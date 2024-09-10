@@ -4,9 +4,8 @@ Instructor: [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/)
 Time: Mondays, Wednesdays, Fridays 2:30-3:45 PM
 Location: ENGR HALL 2317
 Office Hours: after class on Mondays
-Discussions: join [Slack](https://join.slack.com/t/cs703programs-mpl7479/shared_invite/zt-1ehz8r5zp-PFwK89ViQvhb79Fk19gw_w)
 
-Link to the book: https://github.com/lorisdanto/cs703-program-synthesis/blob/main/book/ProgramSynthesisBook.pdf
+Link to the book: https://github.com/lorisdanto/cse291-program-synthesis-loris/blob/main/book/ProgramSynthesisBook.pdf
 
 Here is a list of synthesis papers for a number of application areas:
 https://docs.google.com/spreadsheets/d/1F0MH949En1wn-iCDS6dunkIs8YdwxZjLkXsY7Xy2iro/edit?usp=sharing
