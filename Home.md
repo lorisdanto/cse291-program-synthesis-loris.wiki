@@ -1,9 +1,9 @@
-CSE 703: Program Synthesis
+CSE 291: Program Synthesis
 
-Instructor: [Loris D'Antoni](https://pages.cs.wisc.edu/~loris/)
-Time: Mondays, Wednesdays, Fridays 2:30-3:45 PM
-Location: ENGR HALL 2317
-Office Hours: after class on Mondays
+Instructor: [Loris D'Antoni](https://cseweb.ucsd.edu/~ldantoni/)
+Time: Tue, Thu 11-1220 
+Location: YORK 4080a
+Office Hours: after class on Thursday
 
 Link to the book: https://github.com/lorisdanto/cse291-program-synthesis-loris/blob/main/book/ProgramSynthesisBook.pdf
 
