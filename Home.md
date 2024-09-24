@@ -1,8 +1,11 @@
 CSE 291: Program Synthesis
 
 Instructor: [Loris D'Antoni](https://cseweb.ucsd.edu/~ldantoni/)
+
 Time: Tue, Thu 11-1220 
+
 Location: WLH 2207
+
 Office Hours: after class on Thursday
 
 Link to the book: https://github.com/lorisdanto/cse291-program-synthesis-loris/blob/main/book/ProgramSynthesisBook.pdf
