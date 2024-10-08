@@ -9,12 +9,12 @@
 |Tue<br/> 10/1   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf)  | 
 |Thu<br/> 10/3  | Search space pruning: equivalence reduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)  | 
 |Tue<br/> 10/8  | Search space pruning: top-down constraint propagation. Condition abduction. EUSolver discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)  | 
-|Thu<br/> 10/10  | Search space prioritization. Weighted enumerative search. Euphony discussion. <br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | 
-|Tue<br/> 10/15  | Framework demos. Suggested project ideas. | 
-|Thu<br/> 10/17  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | 
-|Tue<br/> 10/22  | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | 
-|Thu<br/> 10/24  | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | 
-|Tue<br/> 10/29   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
+|Thu<br/> 10/10  | Search space prioritization. Weighted enumerative search. Euphony discussion. Suggested project ideas. <br/>[\[Slides\]](../blob/master/lectures/Lecture04.pdf) | 
+|Tue<br/> 10/15  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | 
+|Thu<br/> 10/17  | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | 
+|Tue<br/> 10/22  | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | 
+|Thu<br/> 10/24  | Loris Travels No Class
+|Tue<br/> 10/29   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) |  
 |Thu<br/> 10/31   | Constraint-based search. Continued. Brahama discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
 |Tue<br/> 11/5   | Unrealizability.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
 |Thu<br/> 11/7   | Unrealizability and Nope discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
