@@ -19,7 +19,7 @@ Most work in this class consists of reading research papers. We will cover one p
 A review should start with a short, neutral summary of the paper (1-2 paragraphs), followed by a list of paper's main contributions/insights, and a list of its limitations. Finally, answer specific questions posted for this paper on the [Reading List](lorisdanto/cs703-program-synthesis/wiki/Reading-List) (if any). Our goal is to get you to think deeply and critically about the paper, not to test you. You won’t be graded on the correctness of your reviews; any non-trivial review will get you credit.
 
 ## Logistics
-The reviews are due every Wednesday by the end of the day. Reviews are submitted via Google Forms. Links to papers and forms, as well as questions you have to answer in your review will be posted in the [Reading List](https://github.com/nadia-polikarpova/cse291-program-synthesis/wiki/Reading-List) at least one week before the review due date.
+The reviews are due every Monday by the end of the day. 
 
 ## Final Project
 The goal of the project is to gain an in-depth understanding of the techniques presented in the course by re-implementing them, applying them to a new domain, or extending them. A list of possible project topics is available [here](https://github.com/nadia-polikarpova/cse291-program-synthesis/wiki/Project-Ideas). You can also suggest your own project, pending instructor approval. If you are already working on a research project that fits the theme of this course, feel free to use this as your final project (but please let us know). If you are taking another 291, feel free to propose a single cross-project for both courses.
