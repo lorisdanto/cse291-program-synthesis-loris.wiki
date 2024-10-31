@@ -19,14 +19,14 @@
 |Tue<br/> 11/5   | Unrealizability.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
 |Thu<br/> 11/7   | Unrealizability and Nope discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
 | |**Module II: Synthesizing Complex Programs** | 
-|Fri<br/> 11/12  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| 
-|Mon<br/> 11/14  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | 
-|Wed<br/> 11/19  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
-|Mon<br/> 11/21 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
-|Wed<br/> 11/26  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
+|Tue<br/> 11/12  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| 
+|Thu<br/> 11/14  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | 
+|Tue<br/> 11/19  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
+|Thu<br/> 11/21 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
+|Tue<br/> 11/26  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
 | |**Module III: Advanced Topics** | 
-|Fri<br/> 11/28  | NO CLASS  <br/> | 
-|Fri<br/> 12/03  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.1-semgus.pdf) | 
-|Mon<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
-|Mon<br/> TBD <br/>|*Project Presentations 1*.|
+|Thu<br/> 11/28  | NO CLASS  <br/> | 
+|Tue<br/> 12/03  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.1-semgus.pdf) | 
+|Thu<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
+|TBD<br/> TBD <br/>|*Project Presentations 1*.|
 |<br/> TBD |  Project Report |
