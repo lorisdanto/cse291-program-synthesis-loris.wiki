@@ -26,7 +26,7 @@
 |Tue<br/> 11/26  | Imperative programs. Hoare logic. Constraint-based synthesis with loop invariants.  <br/>[\[Slides\]](../blob/master/lectures/Lecture12.pdf) | 
 | |**Module III: Advanced Topics** | 
 |Thu<br/> 11/28  | NO CLASS  <br/> | 
-|Tue<br/> 12/03  | Semantics-guided synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.1-semgus.pdf) | 
-|Thu<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture14.pdf) |  
-|TBD<br/> TBD <br/>|*Project Presentations 1*.|
-|<br/> TBD |  Project Report |
+|Tue<br/> 12/03  | Neural and Neuro-Symbolic synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15-polozov.pdf) | 
+|Thu<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture15-polozov.pdf) |  
+|Fri<br/> 12/06 <br/>|*Project Presentations 1*.|
+|<br/> 12/11 |  Project Report |
