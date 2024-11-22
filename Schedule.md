@@ -28,5 +28,5 @@
 |Thu<br/> 11/28  | NO CLASS  <br/> | 
 |Tue<br/> 12/03  | Neural and Neuro-Symbolic synthesis.  <br/>[\[Slides\]](../blob/master/lectures/Lecture15-polozov.pdf) | 
 |Thu<br/> 12/05 |  Neural and Neuro-Symbolic synthesis  <br/>[\[Slides\]](../blob/master/lectures/Lecture15-polozov.pdf) |  
-|Fri<br/> 12/06 <br/>|*Project Presentations 1*.|
+|Fri<br/> 12/06 <br/>|*Project Presentations (CSE 1202)*|
 |<br/> 12/11 |  Project Report |
