@@ -8,6 +8,7 @@ Location: EBU3B 2154
 
 Office Hours: after class on Thursday
 
+Join slack workspace for the class: https://join.slack.com/t/cse291p-fall25/shared_invite/zt-3bgmc2f9e-41tCk~QnFVwXdAlAcJ12Og
 Link to the book: https://github.com/lorisdanto/cse291-program-synthesis-loris/blob/main/book/ProgramSynthesisBook.pdf
 
 Here is a list of synthesis papers for a number of application areas:
