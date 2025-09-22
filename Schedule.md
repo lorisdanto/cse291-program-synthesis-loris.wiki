@@ -4,7 +4,7 @@
 
 | Day           | Class Topic / Reading Assignment | 
 |:-------------:| ----- | 
-|Thu<br/> 9/25   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) [\[Synquid demo\]](http://comcom.csail.mit.edu/demos/#intersection)  | 
+|Thu<br/> 9/25   |**Course Overview:** What is program synthesis? Dimensions in programs synthesis: behavioral constraints, structural constraints, search strategies.<br/>[\[Slides\]](../blob/master/lectures/Lecture01.pdf) | 
 | |**Module I: Synthesizing Simple Programs** | 
 |Tue<br/> 9/30   | Inductive synthesis. Syntax-guided synthesis. Enumerative search: bottom-up vs top-down.<br/>[\[Slides\]](../blob/master/lectures/Lecture02.pdf)  | 
 |Thu<br/> 10/2  | Search space pruning: equivalence reduction. <br/>[\[Slides\]](../blob/master/lectures/Lecture03.pdf)  | 
