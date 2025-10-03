@@ -36,3 +36,6 @@ Overall, projects will be judged in terms of quality of execution, originality a
 
 # Class Participation
 To earn class participation points, you should participate in discussion during the lecture or on the canvas discussion board.
+
+# To Pass the Comprehensive Exam
+You will need a B+ or above on the individual homework problems (e.g., paper reviews)
