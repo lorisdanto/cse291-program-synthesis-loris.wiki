@@ -16,7 +16,7 @@ This course consists of lectures, reading and reviewing research papers, and a f
 Most work in this class consists of reading research papers. We will cover one paper per week. For each paper, you are required to write a review.
 
 ## Content
-A review should start with a short, neutral summary of the paper (1-2 paragraphs), followed by a list of paper's main contributions/insights, and a list of its limitations. Finally, answer specific questions posted for this paper on the [Reading List](lorisdanto/cs703-program-synthesis/wiki/Reading-List) (if any). Our goal is to get you to think deeply and critically about the paper, not to test you. You won’t be graded on the correctness of your reviews; any non-trivial review will get you credit.
+A review should start with a short, neutral summary of the paper (1-2 paragraphs), followed by a list of paper's main contributions/insights, and a list of its limitations. Finally, answer specific questions posted for the paper. Our goal is to get you to think deeply and critically about the paper, not to test you. You won’t be graded solely on the correctness of your reviews; any non-trivial review will get you credit.
 
 ## Logistics
 The reviews are due every Monday by the end of the day. 
