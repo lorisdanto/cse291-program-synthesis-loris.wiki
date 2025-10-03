@@ -17,6 +17,7 @@ Most work in this class consists of reading research papers. We will cover one p
 
 ## Content
 A review should start with a short, neutral summary of the paper (1-2 paragraphs), followed by a list of paper's main contributions/insights, and a list of its limitations. Finally, answer specific questions posted for the paper. Our goal is to get you to think deeply and critically about the paper, not to test you. You won’t be graded solely on the correctness of your reviews; any non-trivial review will get you credit.
+Use of LLMs in writing the paper review will result in a 0 score.
 
 ## Logistics
 The reviews are due every Monday by the end of the day. 
