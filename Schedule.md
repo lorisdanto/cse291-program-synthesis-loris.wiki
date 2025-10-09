@@ -13,13 +13,13 @@
 |Tue<br/> 10/14  | Representation-based search: Version-Space Algebra, Finite Tree Automata. <br/>[\[Slides\]](../blob/master/lectures/Lecture05.pdf) | 
 |Thu<br/> 10/16  | BlinkFill discussion. Stochastic search, MCMC. <br/>[\[Slides\]](../blob/master/lectures/Lecture06.pdf)  | 
 |Tue<br/> 10/21  | Constraint Solving: SAT, SMT. <br/>[\[Slides\]](../blob/master/lectures/Lecture07.pdf) | 
-|Thu<br/> 10/23  | TBD
-|Tue<br/> 10/28   | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) |  
-|Thu<br/> 10/30   | Constraint-based search. Continued. Brahama discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
-|Tue<br/> 11/4   | Unrealizability.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
-|Thu<br/> 11/6   | Unrealizability and Nope discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
+|Thu<br/> 10/23  | Constraint-based search.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) |  
+|Tue<br/> 10/28   | Constraint-based search. Continued. Brahama discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture08.pdf) | 
+|Thu<br/> 10/30   | Unrealizability.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
+|Tue<br/> 11/4   | Unrealizability and Nope discussion.<br/>[\[Slides\]](../blob/master/lectures/Lecture09.0-unrealizability.pdf) | 
 | |**Module II: Synthesizing Complex Programs** | 
-|Tue<br/> 11/11  | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| 
+|Thu<br/> 11/6   | Module I vs II. Rich specifications. Program sketching<br/>[\[Slides\]](../blob/master/lectures/Lecture09.pdf) [\[Slides\]](../blob/master/lectures/Lecture10.pdf)| 
+|Tue<br/> 11/11  | Holiday No Class
 |Thu<br/> 11/13  | Program Sketching (cont.).<br/>[\[Slides\]](../blob/master/lectures/Lecture10.pdf) | 
 |Tue<br/> 11/18  | Type Systems. Type-driven program synthesis. <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
 |Thu<br/> 11/20 | Refinement Types. Type-driven program synthesis (cont.).  <br/>[\[Slides\]](../blob/master/lectures/Lecture11.pdf) | 
